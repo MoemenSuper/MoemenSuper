@@ -1,4 +1,4 @@
-<p align="center">
+ <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond:wght@700&size=38&pause=2900&duration=6500&center=true&vCenter=true&width=720&color=F28C28&letterSpacing=0.3px&lines=Hi,+I'm+Moemen." />
 </p>
 <p align="center">
@@ -13,12 +13,21 @@ I build things that are useful, creative, and a little different — mostly in J
 
 ---
 
-### A few things I've worked on:
+### Selected projects:
 
-- **[Minecraft-TheOtherAlex-mod](https://github.com/MoemenSuper/Minecraft-Herobree-mod)** — a Minecraft horror mod with custom systems and AI-driven interactions
-- **[HeatMap](https://github.com/MoemenSuper/Heat-map)** — an Android app built around live map tracking and territory capture
-- **[AI Laptop Recommender](https://github.com/MoemenSuper/AI-Laptop-Recommender)** — a web app that recommends laptops using an AI model with a fallback system
-- **[Virtual City Simulation](https://github.com/Ademzouabi/city_sim)** — a C++ project focused on OOP and clean architecture
+- **[BCT Regulatory Search](https://github.com/MoemenSuper/BCT-Regulatory-Search)** — An evidence-grounded assistant for searching Banque Centrale de Tunisie circulars and regulatory PDFs. It answers questions using retrieved passages and links evidence to the relevant source pages. Built with Python, FastAPI, React, TypeScript, and Docker.
+
+- **[The Other Alex](https://www.curseforge.com/minecraft/mc-mods/the-other-alex)** — A Minecraft psychological-horror mod built around custom event systems, reactive encounters, and slow-burn scares.
+
+- **[HeatMap](https://github.com/MoemenSuper/Heat-map)** — A team-built Android app that turns walking and running routes into claimable map territories, with live GPS and step tracking, Firebase synchronization, leaderboards, and movement validation.
+
+- **[Enhanced Drone Pathfinder](https://github.com/MoemenSuper/Drone-pathfinder-enhanced-version)** — A Python/Flask pathfinding application combining A* with real-world OpenStreetMap obstacles, terrain-aware route costs, and interactive Google Maps visualization.
+
+- **[Connected Smart Room Simulation](https://github.com/MoemenSuper/Connected-Smart-Room-Simulation)** — A browser-based IoT simulation with sensor readings, an event-driven rule engine, real-time Firebase synchronization, and event logging.
+
+- **[Virtual City Simulation](https://github.com/Ademzouabi/city_sim)** — A C++ object-oriented city simulation featuring different city entities, graph visualization, and a statistics system.
+
+- **[Understand-First Teaching](https://github.com/MoemenSuper/learn-by-understanding)** — A teaching skill for AI agents that uses small examples, reasoning, failure cases, and active recall to make explanations lead to genuine understanding.
 
 ---
 
@@ -26,7 +35,7 @@ I build things that are useful, creative, and a little different — mostly in J
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js" height="36" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,c,js,ts" height="36" />
 
 **Web**
 
@@ -34,7 +43,7 @@ I build things that are useful, creative, and a little different — mostly in J
 
 **Tools**
 
-<img src="https://skillicons.dev/icons?i=flask,firebase,mysql,git" height="36" />
+<img src="https://skillicons.dev/icons?i=fastapi,flask,firebase,mysql,sqlite,docker,git" height="36" />
 
 **Editors**
 
@@ -56,7 +65,6 @@ I build things that are useful, creative, and a little different — mostly in J
 ![Regex](https://img.shields.io/badge/Regex-F28C28?style=flat-square&logoColor=white)
 
 ---
-
 
 ### Things I want to learn more about:
 
