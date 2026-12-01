@@ -21,8 +21,6 @@ I build things that are useful, creative, and a little different — mostly in J
 
 - **[HeatMap](https://github.com/MoemenSuper/Heat-map)** — A team-built Android app that turns walking and running routes into claimable map territories, with live GPS and step tracking, Firebase synchronization, leaderboards, and movement validation.
 
-- **[Enhanced Drone Pathfinder](https://github.com/MoemenSuper/Drone-pathfinder-enhanced-version)** — A Python/Flask pathfinding application combining A* with real-world OpenStreetMap obstacles, terrain-aware route costs, and interactive Google Maps visualization.
-
 - **[Connected Smart Room Simulation](https://github.com/MoemenSuper/Connected-Smart-Room-Simulation)** — A browser-based IoT simulation with sensor readings, an event-driven rule engine, real-time Firebase synchronization, and event logging.
 
 - **[Virtual City Simulation](https://github.com/Ademzouabi/city_sim)** — A C++ object-oriented city simulation featuring different city entities, graph visualization, and a statistics system.
